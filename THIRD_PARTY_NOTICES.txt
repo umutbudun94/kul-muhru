@@ -1,0 +1,110 @@
+KUL MUHRU - THIRD-PARTY NOTICES
+
+KUL MUHRU itself is proprietary (see LICENSE in the source repository). This file
+lists the third-party software that is bundled into the game and its license
+texts. Third-party art, audio and fonts are listed with sources, authors and
+licenses in the in-game "Emegi Gecenler" (Credits) screen and in
+ASSET_LICENSES.md / docs/release/CREDITS.md of the source repository.
+
+Where the license texts for those assets travel with the files:
+  assets/fonts/OFL-Cinzel.txt, OFL-CinzelDecorative.txt, OFL-SourceSans3.txt
+      SIL Open Font License 1.1 with the copyright lines of the font authors
+  assets/ui/LICENSE-game-icons.txt   game-icons.net (CC BY 3.0: Lorc, Delapouite)
+  assets/img/LICENSE-CC0.txt         Kenney Particle Pack and wrad-textures (CC0)
+
+Music credited under Creative Commons Attribution (CC BY):
+  "Oppressive Gloom", "Ishikari Lore", "Desert City" - Kevin MacLeod
+      (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  "Blackmoor Colossus" - Music by Matthew Pablo, www.matthewpablo.com, CC BY 3.0
+  "Arabesque" - Chris Janowiak (brainiac256), CC BY 3.0
+  "Nomads" - Audibert jd / elerya (www.eleryantales.com), CC BY 3.0
+      CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  All tracks were edited (loop cut, level normalised, re-encoded as OGG Vorbis).
+
+Motion data: the data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+
+------------------------------------------------------------------------------
+Phaser 3.90.0 (bundled in the game's JavaScript, assets/phaser-*.js)
+https://phaser.io
+
+The MIT License (MIT)
+
+Copyright (c) 2024 Richard Davey, Phaser Studio Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+------------------------------------------------------------------------------
+eventemitter3 5.x (dependency of Phaser, bundled in assets/phaser-*.js)
+https://github.com/primus/eventemitter3
+
+The MIT License (MIT)
+
+Copyright (c) 2014 Arnout Kazemier
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+Desktop (Steam) build only
+
+Electron 45 (https://www.electronjs.org), MIT, and the Chromium components it
+contains: the license texts are shipped in the install folder as LICENSE and
+LICENSES.chromium.html.
+
+steamworks.js 0.4.0 (https://github.com/ceifa/steamworks.js), MIT:
+
+MIT License
+
+Copyright (c) 2022 Gabriel Francisco Dos Santos
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The Steamworks redistributable (steam_api64.dll) is Valve software, distributed
+under the Steamworks SDK Access Agreement for use with Steam.

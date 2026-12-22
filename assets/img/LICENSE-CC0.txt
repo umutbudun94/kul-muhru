@@ -1,0 +1,11 @@
+Images in this folder are CC0 1.0 Universal (public domain dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+smoke_01.png smoke_08.png star_04.png circle_05.png flare_01.png slash_03.png
+  Kenney "Particle Pack" 1.1 by Kenney Vleugels (www.kenney.nl), CC0.
+  Source mirror: https://github.com/Calinou/kenney-particle-pack (addons/kenney_particle_pack/)
+  Downscaled from 512x512.
+
+stone.jpg
+  "WRAD TEXTURES" seamless/stone2.png by wriks (https://github.com/wwwriks/wrad-textures), CC0.
+  Downscaled from 1024x1024 to 512x512 and converted to greyscale JPEG.

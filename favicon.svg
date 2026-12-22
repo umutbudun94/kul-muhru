@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kül Mührü">
+  <!-- Original emblem for KÜL MÜHRÜ: an eclipsed sun (ash disc, ember corona) sealed by a rune. -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0.52" stop-color="#ffd692"/>
+      <stop offset="0.62" stop-color="#ffa53f"/>
+      <stop offset="0.8" stop-color="#a8551c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a8551c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ash" cx="42%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#24282f"/>
+      <stop offset="1" stop-color="#060709"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#0b0c0f"/>
+  <circle cx="32" cy="32" r="29" fill="url(#glow)"/>
+  <g fill="#ffa53f">
+    <path d="M32 1.5 35 10 29 10Z"/><path d="M32 62.5 29 54 35 54Z"/>
+    <path d="M1.5 32 10 29 10 35Z"/><path d="M62.5 32 54 35 54 29Z"/>
+    <path d="M10.4 10.4 18.4 14.4 14.4 18.4Z"/><path d="M53.6 53.6 45.6 49.6 49.6 45.6Z"/>
+    <path d="M53.6 10.4 49.6 18.4 45.6 14.4Z"/><path d="M10.4 53.6 14.4 45.6 18.4 49.6Z"/>
+  </g>
+  <circle cx="32" cy="32" r="17.5" fill="url(#ash)" stroke="#ffd692" stroke-width="1.5"/>
+  <!-- the seal rune: a vertical stroke crossed by a chevron, like a stamped mark -->
+  <g fill="none" stroke="#ffa53f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 22.5v19"/>
+    <path d="M24.5 27.5 32 34l7.5-6.5"/>
+  </g>
+  <circle cx="32" cy="22.5" r="1.9" fill="#ffd692"/>
+</svg>
